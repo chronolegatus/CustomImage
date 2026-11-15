@@ -53,6 +53,8 @@ modules:
         - jetbrains-mono-fonts-all
         - fish
         - gvfs-smb
+        - fuse
+        - fuse-libs
 
   - type: bling
     install:
