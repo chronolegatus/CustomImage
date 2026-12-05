@@ -36,14 +36,14 @@ modules:
         - hyprcursor
         - noctalia
         - niri
-        - umbriel-nightly
-        - xdg-desktop-portal-umbriel-nightly
+        #- umbriel-nightly
+        #- xdg-desktop-portal-umbriel-nightly
         # greetd stuff
         - greetd
         - polkit
         - accountsservice
         - noctalia-greeter
-        - luciole-nightly
+        #- luciole-nightly
         # batteries I need to put back in
         - pipewire
         - wireplumber
