@@ -24,8 +24,8 @@ modules:
       copr:
         - lionheartp/Hyprland
         - atim/starship
-      files:
-        - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
+      #files:
+        #- https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
     install:
       packages:
         - micro
