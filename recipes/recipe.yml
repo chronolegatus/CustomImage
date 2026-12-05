@@ -24,8 +24,7 @@ modules:
       copr:
         - lionheartp/Hyprland
         - atim/starship
-      #files:
-        #- https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
+        - lemmy/favorites
     install:
       packages:
         - micro
@@ -36,14 +35,14 @@ modules:
         - hyprcursor
         - noctalia
         - niri
-        #- umbriel-nightly
-        #- xdg-desktop-portal-umbriel-nightly
+        - umbriel-git
+        - xdg-desktop-portal-umbriel-git
         # greetd stuff
         - greetd
         - polkit
         - accountsservice
         - noctalia-greeter
-        #- luciole-nightly
+        - luciole-git
         # batteries I need to put back in
         - pipewire
         - wireplumber
